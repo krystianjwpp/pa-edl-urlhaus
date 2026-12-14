@@ -13,7 +13,7 @@ headers = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 }
 
-source_url = f"https://urlhaus-api.abuse.ch/v2/files/exports/{api_key}/urls_full.txt"
+source_url = f"https://urlhaus-api.abuse.ch/v2/files/exports/{api_key}/urls_online.txt"
 
 try:
     response = requests.get(source_url, headers=headers, timeout=30)
