@@ -4,7 +4,7 @@ import sys
 import requests
 
 # Retrieve the Auth-Key securely from environment variables (e.g., GitHub Secrets)
-api_key = os.environ.get("b1b472618dcdea3578764688ef277f1ae230743a43828b86")
+api_key = os.environ.get("ABUSECH_AUTH_KEY", "").strip()
 if not api_key:
     print("Error: ABUSECH_AUTH_KEY environment variable not set.", file=sys.stderr)
     sys.exit(1)
