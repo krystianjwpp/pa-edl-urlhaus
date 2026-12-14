@@ -1,8 +1,11 @@
 name: Update PA URL EDL
 on:
   schedule:
-    - cron: '0 * * * *' # Runs automatically every single hour
-  workflow_dispatch: # Allows you to manually trigger it with a button click
+    - cron: '17 * * * *' # Runs hourly off the top of the hour to avoid API traffic spikes
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -20,6 +23,8 @@ jobs:
         run: pip install requests
 
       - name: Run Parsing Script
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
         run: python parse_domains.py
 
       - name: Commit and Push Clean List
