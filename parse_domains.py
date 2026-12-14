@@ -13,7 +13,7 @@ from collections import defaultdict
 #
 # raw.githubusercontent.com/OWNER/*
 #
-GITHUB_AGGREGATION_THRESHOLD = 3
+GITHUB_AGGREGATION_THRESHOLD = 2
 
 # Your PA-430 URL capacity target.
 # The script will FAIL rather than publish an oversized file.
