@@ -7,7 +7,7 @@ headers = {
 }
 
 # Fetch the raw URLhaus text list
-source_url = "https://urlhaus.abuse.ch/downloads/text/"
+source_url = "https://urlhaus-api.abuse.ch/v2/files/exports/b1b472618dcdea3578764688ef277f1ae230743a43828b86/urls_full.txt"
 response = requests.get(source_url, headers=headers)
 lines = response.text.splitlines()
 
