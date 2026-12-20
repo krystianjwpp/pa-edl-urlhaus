@@ -172,6 +172,7 @@
 103.125.163.10:7080/bot_ppc64
 103.125.163.10:7080/bot_ppc64.tgz
 103.125.163.10:7080/bot_ppc64le
+103.125.163.10:7080/bot_ppc64le.tgz
 103.125.163.10:7080/bot_x86
 103.125.163.10:7080/bot_x86.tgz
 103.125.163.10:7080/bot_x86_64
@@ -285,6 +286,7 @@
 103.164.200.170:7080/bot_arm
 103.164.200.170:7080/bot_arm.tgz
 103.164.200.170:7080/bot_arm64.tgz
+103.164.200.170:7080/bot_arm7
 103.164.200.170:7080/bot_arm7.tgz
 103.164.200.170:7080/bot_armhf
 103.164.200.170:7080/bot_armhf.tgz
@@ -294,6 +296,7 @@
 103.164.200.170:7080/bot_mips.tgz
 103.164.200.170:7080/bot_mipsel
 103.164.200.170:7080/bot_mipsel.tgz
+103.164.200.170:7080/bot_mipsle
 103.164.200.170:7080/bot_mipsle.tgz
 103.164.200.170:7080/bot_ppc64
 103.164.200.170:7080/bot_ppc64.tgz
@@ -412,7 +415,6 @@
 103.47.145.182/11
 103.47.145.182/12
 103.47.145.182/2
-103.47.145.182/4
 103.47.145.182/5
 103.47.145.182/8
 103.47.145.182/l1
@@ -507,9 +509,15 @@
 105.112.83.93:36873/.i
 105.112.83.93:36873/Mozi.m
 105.112.83.93:36873/bin.sh
+105.184.176.53:36051/i
 105.186.165.25:37931/bin.sh
 105.186.165.25:37931/i
+105.186.203.35:55559/bin.sh
+105.186.203.35:55559/i
+105.186.221.32:46321/bin.sh
+105.186.221.32:46321/i
 105.187.44.152:34955/i
+105.225.159.136:42177/bin.sh
 105.225.159.136:42177/i
 105.225.34.180:45061/bin.sh
 105.225.34.180:45061/i
@@ -585,6 +593,13 @@
 109.245.220.229:44758/Mozi.m
 109.245.220.229:44758/i
 109.25.123.70:8080/sshd
+109.63.118.181:11832/.i
+109.63.118.184:19907/.i
+109.63.118.191:12653/.i
+109.63.118.191:19580/.i
+109.63.118.197:38781/.i
+109.63.118.200:25907/.i
+109.63.118.200:49561/.i
 109.73.242.146:49426/.i
 109.73.242.146:49426/Mozi.m
 109.73.242.146:49426/i
@@ -595,6 +610,7 @@
 109.92.143.90:65469/.i
 109.92.143.90:65469/Mozi.m
 109.92.143.90:65469/bin.sh
+109.92.143.90:65469/i
 110.173.53.101/?h=110.173.53.101&p=80&t=ws&a=a32&stage=true
 110.173.53.99/?h=110.173.53.99&p=80&t=ws&a=a32&stage=true
 110.186.230.17:42394/bin.sh
@@ -675,13 +691,16 @@
 112.239.103.107:47799/bin.sh
 112.239.103.107:47799/i
 112.239.96.38:54860/i
+112.247.8.252:57996/i
 112.248.113.162:36882/bin.sh
+112.248.113.162:36882/i
 112.248.113.201:49152/bin.sh
 112.248.113.201:49152/i
 112.248.115.81:40564/bin.sh
 112.248.115.81:40564/i
 112.248.187.1:44944/bin.sh
 112.248.187.1:44944/i
+112.248.82.80:42993/i
 112.249.195.135:57279/bin.sh
 112.249.195.135:57279/i
 112.249.197.214:55875/bin.sh
@@ -710,6 +729,7 @@
 113.205.237.9:56699/i
 113.206.163.251:48689/bin.sh
 113.206.163.251:48689/i
+113.211.52.248:23363/.i
 113.211.52.248:23363/Mozi.m
 113.230.249.19:41984/bin.sh
 113.230.249.19:41984/i
@@ -775,6 +795,7 @@
 115.49.6.225:53917/i
 115.50.231.82:34107/bin.sh
 115.50.231.82:34107/i
+115.50.97.102:46903/i
 115.51.1.78:56921/bin.sh
 115.51.1.78:56921/i
 115.51.186.193:35019/bin.sh
@@ -792,6 +813,7 @@
 115.56.110.52:43981/bin.sh
 115.56.110.52:43981/i
 115.56.146.225:52319/i
+115.57.164.167:49523/i
 115.57.59.125:34248/bin.sh
 115.57.59.125:34248/i
 115.59.159.156:35298/i
@@ -839,7 +861,6 @@
 117.20.17.17:58392/i
 117.211.213.246:42224/bin.sh
 117.211.213.246:42224/i
-117.215.129.223/sshd
 117.24.141.152:58680/i
 117.240.155.245:30010/sshd
 117.240.155.245:30120/sshd
@@ -954,7 +975,10 @@
 119.91.141.214:1234/AV.scr
 119.91.141.214:1234/Photo.scr
 119.91.141.214:1234/Video.scr
+119.99.167.204:36498/i
 119.99.248.161:36388/i
+119.99.250.82:38306/bin.sh
+119.99.250.82:38306/i
 120.196.95.249:1312/.i
 120.196.95.249:1312/Mozi.m
 120.196.95.249:1312/bin.sh
@@ -1010,6 +1034,8 @@
 120.28.135.254:41176/i
 120.28.139.212:59727/bin.sh
 120.28.139.212:59727/i
+120.28.144.161:39125/i
+120.28.151.71:59470/i
 120.28.161.60:60628/i
 120.28.164.12:57134/bin.sh
 120.28.164.12:57134/i
@@ -1027,6 +1053,7 @@
 120.28.212.118:54631/bin.sh
 120.28.212.118:54631/i
 120.28.212.172:51456/bin.sh
+120.28.212.172:51456/i
 120.28.214.81:48418/bin.sh
 120.28.214.81:48418/i
 120.28.215.200:57311/bin.sh
@@ -1055,6 +1082,7 @@
 120.76.202.116:18443/igY3
 120.79.64.164:58232/02.08.2022.exe
 120.84.213.15:55205/i
+120.84.213.28:34039/i
 120.84.214.133:43933/bin.sh
 120.84.214.133:43933/i
 120.84.214.164:49005/i
@@ -1119,7 +1147,11 @@
 122.201.25.95:56567/Mozi.m
 122.201.25.95:56567/bin.sh
 122.201.25.95:56567/i
+123.10.139.187:34007/i
+123.10.71.158:36863/bin.sh
 123.10.71.158:36863/i
+123.11.221.173:57212/bin.sh
+123.11.221.173:57212/i
 123.117.136.97:9000/Photo.scr
 123.12.220.101:58694/i
 123.129.7.76:49052/i
@@ -1138,6 +1170,7 @@
 123.154.117.134:41028/i
 123.170.98.66:51486/bin.sh
 123.170.98.66:51486/i
+123.190.200.176:52087/i
 123.190.227.82:54633/i
 123.200.25.54:48288/.i
 123.200.25.54:48288/Mozi.m
@@ -1168,6 +1201,7 @@
 124.131.128.172:38753/bin.sh
 124.131.128.172:38753/i
 124.135.160.41:35404/bin.sh
+124.162.74.246:40592/bin.sh
 124.162.74.246:40592/i
 124.220.22.82:18443/aaa9
 124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=a32&stage=true
@@ -1223,7 +1257,6 @@
 128.14.230.99/agent-armv6
 128.14.230.99/stg_bench_dlink.sh
 129.0.120.134:9999/.i
-129.0.120.134:9999/Mozi.m
 129.0.120.134:9999/bin.sh
 129.0.120.134:9999/i
 129.146.132.215/zzfleet.git/xray-bin
@@ -1313,6 +1346,7 @@
 131.108.39.235:1237/Mozi.m
 131.108.39.235:1237/bin.sh
 131.108.39.235:1237/i
+131.196.94.133:60427/.i
 132.148.78.83/
 132.226.90.98:8899/implant-cc
 132.226.90.98:8899/implant-eve
@@ -1391,6 +1425,7 @@
 139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=w64&stage=true
 14-0-204-188.static.pccw-hkt.com/sshd
 14.0.204.188/sshd
+14.185.91.244:31908/.i
 14.224.205.246:81/info.zip
 14.33.21.97:35818/.i
 14.43.135.208:36392/.i
@@ -1757,6 +1792,9 @@
 154.126.186.59:8618/Mozi.m
 154.126.186.59:8618/bin.sh
 154.126.186.59:8618/i
+154.126.222.133:60592/.i
+154.126.222.133:6147/.i
+154.126.222.164:52283/.i
 154.197.69.21/bot.sh
 154.197.69.21/bot/arm
 154.197.69.21/bot/arm64
@@ -1771,6 +1809,11 @@
 154.217.234.59:9100/chisel.gz
 154.217.234.59:9100/chisel_v1120_win_amd64.exe
 154.217.234.59:9100/chisel_win.exe
+154.23.102.255:6779/.i
+154.23.110.237:30625/.i
+154.23.19.244:13096/.i
+154.23.28.149:51949/.i
+154.23.73.90:15533/.i
 154.26.133.93/nw_update1
 154.66.106.155:8080/msedge.exe
 154.73.64.24:41934/Mozi.m
@@ -1996,6 +2039,7 @@
 162.251.94.29:9010/winmm.dll
 163.142.190.26:37413/bin.sh
 163.142.190.26:37413/i
+163.142.77.69:33792/bin.sh
 163.142.77.69:33792/i
 163.142.86.237:49220/bin.sh
 163.142.86.237:49220/i
@@ -2256,6 +2300,7 @@
 175.101.31.92:37874/Mozi.m
 175.101.31.92:37874/bin.sh
 175.101.31.92:37874/i
+175.106.44.206:59528/bin.sh
 175.107.23.152:47842/bin.sh
 175.107.23.152:47842/i
 175.147.22.230:54792/i
@@ -2292,10 +2337,12 @@
 176.62.179.34:28825/i
 176.79.150.224:37944/.i
 176.90.32.131:28059/.i
+177.191.190.67:19685/.i
 177.22.88.133:8080/.x/pax.txt
 177.247.15.185:5451/.i
 177.247.15.185:5451/Mozi.m
 177.247.15.185:5451/i
+177.35.62.121:27282/.i
 177.86.229.20:40332/i
 178.131.180.41:4113/.i
 178.131.65.82:12786/.i
@@ -2342,6 +2389,8 @@
 178.210.214.48:9814/bin.sh
 178.210.214.48:9814/i
 178.234.31.242:61420/.i
+178.245.145.220:59905/.i
+178.245.216.37:54208/.i
 178.48.13.117:21861/.i
 178.48.13.117:21861/Mozi.m
 178.48.13.117:21861/bin.sh
@@ -2364,6 +2413,7 @@
 179.51.168.26:10428/.i
 179.51.168.26:10428/i
 179.63.168.2:8082/tftp
+180.116.253.191:4876/i
 180.149.198.22/
 180.157.11.49:42275/bin.sh
 180.157.11.49:42275/i
@@ -2373,6 +2423,7 @@
 180.165.28.32:51040/assets/vBJt3FqIb.js
 180.165.28.32:51040/assets/vr0UQxwYG.js
 180.165.28.32:51040/assets/vv5r8L9Qx.js
+180.188.142.2:55301/bin.sh
 180.188.142.2:55301/i
 180.190.203.38:50161/i
 180.191.17.154:40206/.i
@@ -2406,7 +2457,6 @@
 181.129.100.123:30581/i
 181.129.182.138:50370/
 181.129.182.138:50370/bin.sh
-181.129.182.138:50370/i
 181.129.2.18:15557/.i
 181.129.2.18:15557/Mozi.m
 181.129.2.18:15557/bin.sh
@@ -2456,6 +2506,7 @@
 182.113.40.208:54877/i
 182.113.95.14:40501/i
 182.116.115.208:60807/i
+182.116.55.47:34937/i
 182.116.76.192:54321/i
 182.116.94.13:41218/i
 182.119.166.92:49563/i
@@ -2478,7 +2529,6 @@
 182.163.114.232/info.zip
 182.235.148.10:47710/.i
 182.235.148.10:47710/Mozi.m
-182.235.148.10:47710/bin.sh
 182.235.148.10:47710/i
 182.52.51.239/scripts/23
 182.52.51.239/scripts/23s
@@ -2503,6 +2553,7 @@
 183.30.204.187:2213/Video.lnk
 183.30.204.187:2213/Video.scr
 183.30.204.187:2213/info.zip
+183.35.50.237:45205/bin.sh
 183.60.226.2:38080/aaa9
 184.174.20.150:8040/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest&c=bat&c=&c=&c=&c=&c=&c=&c=
 184.185.30.182:29029/.i
@@ -2685,6 +2736,7 @@
 188.0.131.200:15427/Mozi.m
 188.0.131.200:15427/bin.sh
 188.0.131.200:15427/i
+188.114.4.21:58754/bin.sh
 188.114.4.21:58754/i
 188.118.38.161/info.zip
 188.129.186.246:53754/.i
@@ -2716,6 +2768,7 @@
 188.44.110.215:60566/Mozi.m
 188.44.110.215:60566/bin.sh
 188.44.110.215:60566/i
+188.56.218.249:57293/.i
 188.72.6.218:43597/.i
 188.72.6.218:43597/Mozi.m
 188.72.6.218:43597/bin.sh
@@ -2748,6 +2801,7 @@
 190.109.244.17:42210/i
 190.109.244.20:39077/bin.sh
 190.109.244.20:39077/i
+190.109.244.236:40094/i
 190.109.244.34:50556/bin.sh
 190.109.244.34:50556/i
 190.109.244.37:54564/bin.sh
@@ -2772,6 +2826,7 @@
 190.109.245.250:34805/i
 190.109.248.124:42353/bin.sh
 190.109.248.124:42353/i
+190.109.248.149:51500/i
 190.109.248.19:44713/bin.sh
 190.109.248.19:44713/i
 190.109.248.223:36667/bin.sh
@@ -2784,6 +2839,7 @@
 190.109.250.6:32841/i
 190.109.251.133:51442/bin.sh
 190.109.251.133:51442/i
+190.109.251.42:50805/i
 190.109.252.116:52774/bin.sh
 190.109.252.116:52774/i
 190.109.252.130:58687/i
@@ -3011,9 +3067,12 @@
 195.95.253.86:44754/bin.sh
 195.95.253.86:44754/i
 196.188.75.58:35086/bin.sh
+196.188.75.58:35086/i
+196.189.3.1:55698/i
 196.189.68.239:40039/bin.sh
 196.189.68.239:40039/i
 196.189.69.192:45049/bin.sh
+196.189.69.192:45049/i
 196.191.231.12:52933/bin.sh
 196.191.231.12:52933/i
 196.251.102.210/2/config.json
@@ -3059,16 +3118,21 @@
 197.159.1.58:25983/Mozi.m
 197.159.1.58:25983/bin.sh
 197.159.1.58:25983/i
+197.249.65.71:39625/.i
 198.2.85.215:56271/i
 198.91.87.184/
 1wvfp73huh.ufs.sh/f/TpFkH170dzixiTubFjW5B7Tn9osHF03JWA4buircKM6qdYS8
 2.136.203.189:10042/sshd
 2.136.63.232:92/tftp
 2.176.97.193:56504/.i
+2.180.139.71:14204/.i
+2.181.1.99:64572/.i
+2.184.45.205:2427/.i
 2.187.18.196:37105/.i
 2.188.174.35:36422/.i
 2.188.174.35:36422/i
 2.189.142.13:49345/.i
+2.193.49.48:36222/.i
 2.249.168.187:53397/Mozi.m
 2.249.168.187:53397/bin.sh
 2.249.168.187:53397/i
@@ -3207,6 +3271,7 @@
 203.101.187.14:54848/i
 203.101.187.5:56015/i
 203.109.201.77:8358/.i
+203.109.201.77:8358/Mozi.m
 203.109.201.77:8358/i
 203.115.101.21:32242/i
 203.121.236.145//info.zip
@@ -3304,6 +3369,194 @@
 212.3.211.157:50080//sshd
 212.3.211.157:50080/sshd
 212.3.211.157:51080/sshd
+212.64.216.96/ah
+212.64.216.96/arm
+212.64.216.96/arm5
+212.64.216.96/arm6
+212.64.216.96/arm7
+212.64.216.96/b
+212.64.216.96/bins/ah
+212.64.216.96/bins/arm
+212.64.216.96/bins/arm4
+212.64.216.96/bins/arm5
+212.64.216.96/bins/arm6
+212.64.216.96/bins/arm7
+212.64.216.96/bins/b
+212.64.216.96/bins/bo
+212.64.216.96/bins/bork
+212.64.216.96/bins/curl.sh
+212.64.216.96/bins/esf
+212.64.216.96/bins/f
+212.64.216.96/bins/ftpget.sh
+212.64.216.96/bins/g
+212.64.216.96/bins/jklarm
+212.64.216.96/bins/jklarm4
+212.64.216.96/bins/jklarm5
+212.64.216.96/bins/jklarm6
+212.64.216.96/bins/jklarm7
+212.64.216.96/bins/jklm68k
+212.64.216.96/bins/jklmips
+212.64.216.96/bins/jklmpsl
+212.64.216.96/bins/jklppc
+212.64.216.96/bins/jklsh4
+212.64.216.96/bins/jklspc
+212.64.216.96/bins/jklx86
+212.64.216.96/bins/li
+212.64.216.96/bins/lol
+212.64.216.96/bins/m68k
+212.64.216.96/bins/mips
+212.64.216.96/bins/mpsl
+212.64.216.96/bins/n3881.sh
+212.64.216.96/bins/nabarm
+212.64.216.96/bins/nabarm4
+212.64.216.96/bins/nabarm5
+212.64.216.96/bins/nabarm6
+212.64.216.96/bins/nabarm7
+212.64.216.96/bins/nabm68k
+212.64.216.96/bins/nabmips
+212.64.216.96/bins/nabmpsl
+212.64.216.96/bins/nabppc
+212.64.216.96/bins/nabsh4
+212.64.216.96/bins/nabspc
+212.64.216.96/bins/nabx86
+212.64.216.96/bins/netcom
+212.64.216.96/bins/nklarm
+212.64.216.96/bins/nklarm4
+212.64.216.96/bins/nklarm5
+212.64.216.96/bins/nklarm6
+212.64.216.96/bins/nklarm7
+212.64.216.96/bins/nklm68k
+212.64.216.96/bins/nklmips
+212.64.216.96/bins/nklmpsl
+212.64.216.96/bins/nklppc
+212.64.216.96/bins/nklsh4
+212.64.216.96/bins/nklspc
+212.64.216.96/bins/nklx86
+212.64.216.96/bins/nkppc
+212.64.216.96/bins/nksh4
+212.64.216.96/bins/nkx86
+212.64.216.96/bins/ppc
+212.64.216.96/bins/s
+212.64.216.96/bins/sh4
+212.64.216.96/bins/sl
+212.64.216.96/bins/spc
+212.64.216.96/bins/splarm
+212.64.216.96/bins/splarm5
+212.64.216.96/bins/splarm6
+212.64.216.96/bins/splarm7
+212.64.216.96/bins/splm68k
+212.64.216.96/bins/splmips
+212.64.216.96/bins/splmpsl
+212.64.216.96/bins/splppc
+212.64.216.96/bins/splsh4
+212.64.216.96/bins/splspc
+212.64.216.96/bins/splx86
+212.64.216.96/bins/tetmips
+212.64.216.96/bins/tftp.sh
+212.64.216.96/bins/tot
+212.64.216.96/bins/v
+212.64.216.96/bins/weed
+212.64.216.96/bins/wert
+212.64.216.96/bins/wget.sh
+212.64.216.96/bins/wgets.sh
+212.64.216.96/bins/x
+212.64.216.96/bins/x86
+212.64.216.96/bins/z
+212.64.216.96/bins/zerarm
+212.64.216.96/bins/zerarm5
+212.64.216.96/bins/zerarm6
+212.64.216.96/bins/zerarm7
+212.64.216.96/bins/zerm68k
+212.64.216.96/bins/zermips
+212.64.216.96/bins/zermpsl
+212.64.216.96/bins/zerppc
+212.64.216.96/bins/zersh4
+212.64.216.96/bins/zerspc
+212.64.216.96/bins/zerx86
+212.64.216.96/bins/zxc.sh
+212.64.216.96/bo
+212.64.216.96/bork
+212.64.216.96/buf
+212.64.216.96/chomp
+212.64.216.96/esf
+212.64.216.96/f
+212.64.216.96/g
+212.64.216.96/h
+212.64.216.96/jklarm
+212.64.216.96/jklarm5
+212.64.216.96/jklarm6
+212.64.216.96/jklarm7
+212.64.216.96/jklm68k
+212.64.216.96/jklmips
+212.64.216.96/jklmpsl
+212.64.216.96/jklppc
+212.64.216.96/jklsh4
+212.64.216.96/jklspc
+212.64.216.96/jklx86
+212.64.216.96/lol
+212.64.216.96/m68k
+212.64.216.96/mips
+212.64.216.96/mpsl
+212.64.216.96/n3881.sh
+212.64.216.96/nabarm
+212.64.216.96/nabarm5
+212.64.216.96/nabarm6
+212.64.216.96/nabarm7
+212.64.216.96/nabm68k
+212.64.216.96/nabmips
+212.64.216.96/nabmpsl
+212.64.216.96/nabppc
+212.64.216.96/nabsh4
+212.64.216.96/nabspc
+212.64.216.96/nabx86
+212.64.216.96/netcom
+212.64.216.96/nklarm
+212.64.216.96/nklarm5
+212.64.216.96/nklarm6
+212.64.216.96/nklarm7
+212.64.216.96/nklm68k
+212.64.216.96/nklmips
+212.64.216.96/nklmpsl
+212.64.216.96/nklppc
+212.64.216.96/nklsh4
+212.64.216.96/nklspc
+212.64.216.96/nklx86
+212.64.216.96/phi.sh
+212.64.216.96/ppc
+212.64.216.96/s
+212.64.216.96/sh4
+212.64.216.96/sl
+212.64.216.96/spc
+212.64.216.96/splarm
+212.64.216.96/splarm5
+212.64.216.96/splarm6
+212.64.216.96/splarm7
+212.64.216.96/splm68k
+212.64.216.96/splmips
+212.64.216.96/splmpsl
+212.64.216.96/splppc
+212.64.216.96/splsh4
+212.64.216.96/splspc
+212.64.216.96/splx86
+212.64.216.96/tftp.sh
+212.64.216.96/tot
+212.64.216.96/v
+212.64.216.96/weed
+212.64.216.96/wert
+212.64.216.96/x
+212.64.216.96/x86
+212.64.216.96/z
+212.64.216.96/zerarm
+212.64.216.96/zerarm5
+212.64.216.96/zerarm6
+212.64.216.96/zerarm7
+212.64.216.96/zerm68k
+212.64.216.96/zermips
+212.64.216.96/zermpsl
+212.64.216.96/zerppc
+212.64.216.96/zersh4
+212.64.216.96/zerspc
+212.64.216.96/zerx86
 212.68.34.150/Bootstrap.dll
 212.68.34.150/HealthService.exe
 212.68.34.150/SecurityHealthMonitor.exe
@@ -3445,6 +3698,7 @@
 219.156.97.211:46312/i
 219.157.19.242:38168/bin.sh
 219.157.19.242:38168/i
+219.157.240.252:50932/bin.sh
 219.157.240.252:50932/i
 220.158.234.164/Sakura.sh
 220.158.234.164/arm
@@ -3499,6 +3753,8 @@
 222.127.158.71:46061/i
 222.127.170.183:42215/bin.sh
 222.127.170.183:42215/i
+222.127.186.27:48072/i
+222.127.48.44:49452/bin.sh
 222.127.55.224:58988/bin.sh
 222.127.55.224:58988/i
 222.127.60.98:32900/Mozi.m
@@ -3508,9 +3764,11 @@
 222.127.71.33:55457/i
 222.127.73.15:56043/bin.sh
 222.127.73.15:56043/i
+222.127.76.16:34297/bin.sh
 222.127.76.16:34297/i
 222.127.76.238:41791/bin.sh
 222.127.76.238:41791/i
+222.132.254.91:51697/i
 222.134.163.238:50779/bin.sh
 222.134.163.238:50779/i
 222.134.163.86:43938/bin.sh
@@ -3562,9 +3820,9 @@
 22lp1.784bcct.life/1fcb3049086b47329447-1.9.xpi
 23.132.164.13:44444/aaa9
 23.184.48.236:8899/xmrig
-23.239.12.230:3064/Mozi.m
 23.254.195.48:8099/bx_amd64.p
 23.94.82.9:8040/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+24.190.222.71:54843/bin.sh
 24.190.222.71:54843/i
 24.234.159.5:1111//sshd
 24.234.159.5:1111/sshd
@@ -3605,6 +3863,7 @@
 27.215.47.163:35769/i
 27.215.81.147:51062/bin.sh
 27.215.81.147:51062/i
+27.219.235.168:53220/i
 27.219.46.233:53237/.i
 27.219.46.233:53237/Mozi.m
 27.219.46.233:53237/bin.sh
@@ -3753,6 +4012,7 @@
 36.255.97.219/flutter.arm8
 36.255.97.219/flutter.m68k
 36.255.97.219/flutter.mips
+36.255.97.219/flutter.mipsel
 36.255.97.219/flutter.ppc
 36.255.97.219/flutter.x86
 36.255.97.219/flutter.x86_64
@@ -3784,7 +4044,6 @@
 36.66.168.49:4656/bin.sh
 36.66.168.49:4656/i
 36.67.246.82:22072/.i
-36.67.246.82:22072/i
 36.67.66.178:23987/.i
 36.67.66.178:23987/Aqua.arm4
 36.67.66.178:23987/Aqua.arm6
@@ -3826,6 +4085,7 @@
 37.143.133.215:46668/.i
 37.143.133.215:46668/bin.sh
 37.143.133.215:46668/i
+37.148.98.193:1302/.i
 37.156.19.167:60571/.i
 37.156.19.167:60571/i
 37.156.8.131:31179/.i
@@ -3862,6 +4122,7 @@
 37.49.229.65/a
 37.49.229.65/arm7
 37.49.229.65/mips
+37.54.37.70:60026/bin.sh
 37.57.33.51:49049/Mozi.m
 37.57.33.51:49049/bin.sh
 37.57.33.51:49049/i
@@ -3871,6 +4132,8 @@
 38.137.249.60:1665/i
 38.21.70.57:58013/bin.sh
 38.21.70.57:58013/i
+38.52.186.245:59177/bin.sh
+38.52.186.245:59177/i
 38.54.37.216/main.exe
 38.60.134.172/ps.exe
 38.60.91.248:8000/cryptsvc-helper.exe
@@ -3931,6 +4194,7 @@
 39.74.244.24:37103/bin.sh
 39.82.84.56:49679/bin.sh
 39.82.84.56:49679/i
+39.88.4.181:46673/bin.sh
 39.88.4.181:46673/i
 41.160.234.219:14492/bin.sh
 41.160.234.219:14492/i
@@ -3948,6 +4212,7 @@
 41.38.56.232:8561/Mozi.m
 41.38.56.232:8561/bin.sh
 41.38.56.232:8561/i
+41.74.122.151:54882/.i
 41.77.74.90:10702/.i
 41.77.74.90:10702/Mozi.m
 41.77.74.90:10702/i
@@ -3956,6 +4221,7 @@
 41.87.80.123/pty10
 41.87.80.123/pty3
 41.87.80.123/pty4
+42.114.179.122:57609/.i
 42.119.213.151:57609/.i
 42.177.122.14:39007/Mozi.m
 42.177.122.14:39007/bin.sh
@@ -3965,6 +4231,8 @@
 42.178.168.195:36466/i
 42.178.21.237:58241/bin.sh
 42.178.21.237:58241/i
+42.224.4.255:40730/bin.sh
+42.224.4.255:40730/i
 42.224.4.48:37469/i
 42.224.98.107:52296/bin.sh
 42.227.190.98:34306/i
@@ -3972,10 +4240,13 @@
 42.228.239.146:52095/i
 42.228.32.226:53632/bin.sh
 42.228.32.226:53632/i
+42.230.230.27:50325/i
+42.230.55.165:54813/i
 42.231.221.218:38973/bin.sh
 42.231.221.218:38973/i
 42.231.90.61:54674/bin.sh
 42.231.90.61:54674/i
+42.235.166.77:49609/i
 42.235.2.216:41759/bin.sh
 42.235.2.216:41759/i
 42.55.30.36:47609/bin.sh
@@ -4196,6 +4467,7 @@
 45.152.65.39:8001/test_mips_r2
 45.152.65.39:8001/test_mips_sf
 45.152.65.39:8001/xmrig.x86_64
+45.166.188.48:49068/bin.sh
 45.166.188.48:49068/i
 45.173.12.30:17886/.i
 45.173.12.30:17886/i
@@ -4223,6 +4495,7 @@
 45.225.135.18/o
 45.225.135.18/w.sh
 45.227.253.132:45333/aaa9
+45.231.145.15:46108/i
 45.234.234.14:16507/.i
 45.234.234.14:16507/Mozi.m
 45.234.234.14:16507/bin.sh
@@ -4234,6 +4507,8 @@
 45.250.231.30:1336/i
 45.76.122.186/cron
 45.77.254.180/
+46.100.37.44:17167/.i
+46.100.39.194:37572/.i
 46.100.5.27:5004/.i
 46.100.56.234:5820/.i
 46.151.182.129:8080/22hyrueiuq.exe
@@ -4253,6 +4528,22 @@
 46.171.144.226:1081/sshd
 46.171.144.226:1082/sshd
 46.175.139.20:11074/i
+46.184.141.84:47886/.i
+46.184.142.42:45400/.i
+46.184.155.69:58946/.i
+46.184.155.69:60228/.i
+46.184.155.97:62679/.i
+46.184.160.15:26982/.i
+46.184.160.15:36093/.i
+46.184.160.15:46234/.i
+46.184.160.233:59940/.i
+46.184.160.248:4791/.i
+46.184.161.36:56565/.i
+46.184.162.108:51435/.i
+46.184.162.45:50953/.i
+46.184.163.114:27758/.i
+46.184.163.150:41233/.i
+46.184.163.21:59687/.i
 46.19.140.50:2083/aaa9
 46.19.140.50:8080/a2.ps1
 46.19.140.50:8080/beacon.bin
@@ -4336,6 +4627,8 @@
 46.250.54.75:83/sshd
 46.250.54.75:84//sshd
 46.250.54.75:84/sshd
+46.42.86.115:46915/.i
+46.42.86.116:42106/.i
 47.100.183.95:10010/?a=a32&h=47.100.183.95&t=ws_&p=10010
 47.100.183.95:10010/?a=a64&h=47.100.183.95&t=ws_&p=10010
 47.100.183.95:10010/?a=d64&h=47.100.183.95&t=ws_&p=10010
@@ -4588,6 +4881,8 @@
 58.145.168.170:25222/i
 58.172.132.34:49052/i
 58.211.144.243:800/wget.sh
+58.216.71.181:28151/.i
+58.216.71.181:50796/.i
 58.227.227.64:27900/.i
 58.255.40.138:56944/i
 58.255.40.91:44839/bin.sh
@@ -4605,8 +4900,10 @@
 59.1.58.161:63343/.i
 59.110.9.189:9684/linux
 59.180.128.76:37789/bin.sh
+59.180.128.76:37789/i
 60.19.218.248:49872/bin.sh
 60.19.218.248:49872/i
+60.19.222.182:56438/i
 60.205.138.103:9001/?a=m64&h=60.205.138.103&t=tcp_&p=9001
 60.205.138.103:9001/?h=60.205.138.103&p=9001&t=tcp&a=d64&stage=true
 60.205.138.103:9001/?h=60.205.138.103&p=9001&t=tcp&a=m64&stage=true
@@ -4621,6 +4918,7 @@
 61.246.21.166:56257/.i
 61.246.21.166:56257/Mozi.m
 61.52.150.0:59011/i
+61.52.43.197:36526/bin.sh
 61.52.43.197:36526/i
 61.52.43.92:60526/bin.sh
 61.52.43.92:60526/i
@@ -4742,6 +5040,7 @@
 66.205.238.168:54206/Mozi.m
 66.205.238.168:54206/bin.sh
 66.205.238.168:54206/i
+66.212.187.209:45127/.i
 66.71.242.67/curl
 66.71.242.68/curl
 66.71.242.69/curl
@@ -4840,6 +5139,7 @@
 76.53.38.126:8090/sshd
 76.53.38.126:8888//sshd
 76.53.38.126:8888/sshd
+76.76.195.174:62922/Mozi.m
 76.76.195.174:62922/bin.sh
 76.76.195.174:62922/i
 77.172.14.72/AV.lnk
@@ -4925,6 +5225,7 @@
 79.116.196.2:20234/.i
 79.162.206.82:5101/sshd
 79.179.166.54:56843/i
+79.191.224.31:55987/.i
 79.7.188.168:22524/.i
 79.76.115.47:8443/.pw79/p
 79.76.115.47:8443/.pw79b/p
@@ -4989,7 +5290,6 @@
 8.222.247.229:60132/linux
 80.11.205.254:33487/.i
 80.11.25.16/AV.lnk
-80.11.25.16:41800/info.zip
 80.11.36.4:10014/sshd
 80.11.36.4:10018/sshd
 80.11.36.4:10019/sshd
@@ -5183,7 +5483,6 @@
 85.204.105.97:30802/.i
 85.204.105.97:30802/i
 85.239.147.42/getup
-85.72.39.196:39497
 85.72.39.196:39497/.i
 85.72.39.196:39497/Mozi.m
 85.72.39.196:39497/bin.sh
@@ -5192,8 +5491,12 @@
 86.106.101.159:1026/sshd
 86.106.155.155:8081/sshd
 86.89.95.77:8999/sshd
+87.0.98.160:21609/.i
+87.0.98.160:31638/.i
+87.0.98.160:49470/.i
 87.107.138.150:36422/i
 87.119.108.21:40462/
+87.119.108.21:40462/.i
 87.119.108.21:40462/i
 87.155.240.14:58039/bin.sh
 87.155.240.14:58039/i
@@ -5209,6 +5512,8 @@
 87.227.140.66:9999/Video.scr
 87.227.72.173:48252/bin.sh
 87.227.72.173:48252/i
+87.249.142.126:60800/AV.scr
+87.249.142.126:60800/Photo.scr
 87.249.142.126:60800/Video.scr
 87.249.142.126:60800/info.zip
 87.255.198.207:20769/.i
@@ -5343,6 +5648,8 @@
 91.244.112.102:7861/i
 91.247.124.188:8937/
 91.247.124.188:8937/i
+91.9.209.128:40303/bin.sh
+91.9.209.128:40303/i
 91.9.216.95:39352/bin.sh
 91.92.33.46/Zabota.exe
 91.92.35.215:7768/bot.apk
@@ -5445,6 +5752,7 @@
 95.155.243.196:33648/bin.sh
 95.155.243.196:33648/i
 95.165.208.90:42699/.i
+95.170.113.242:62214/.i
 95.170.113.242:62214/i
 95.170.116.28:21086/.i
 95.170.116.28:21086/Mozi.m
@@ -5576,6 +5884,7 @@ best10cdn.blob.core.windows.net/recipes/staging/a-89fb7017-7780-4b72-950d-c2db11
 bj5y6-0f-9h4-9fgg4-1324992141.cos.ap-bangkok.myqcloud.com/yn5og-40i6-9gu-9hjf.html
 blessdayservices.org/up/
 blinuxshell.ir/users/poko/poko.pl
+blit.co.za/srv/qs/6v/u3i8pb4y.zip
 blogs.sokun.jp/DE_de/TEJQSYF3366492/GER/Rechnungszahlung/
 bloom-88.com/f/nt5ax1_btyoxzizb9whm9q/nuyar9lb
 bmdcompany.com/
@@ -50920,6 +51229,7 @@ github.com/icebeenippers56/dIScoRDZaPret/releases/download/1.9.9c/zapret-discord
 github.com/icebeenippers56/diScord-ZaPrET-1.9.9C/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip
 github.com/icebeenippers56/zAprEt_DIScOrD/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip
 github.com/icebeenippers56/zaPReTdIsCorD/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip
+github.com/icedcpr-design/derive/releases/download/3.1/Derivexyz_DocuSignInstaller.zip
 github.com/icedcpr-design/iota/releases/download/11.0.0/Iota_DocuSignInstaller.zip
 github.com/icedcpr-design/liquid-btc/releases/download/10.1/liquidbtcnetwork_Tax_Status_Report.zip
 github.com/icedcpr-design/suicetus/releases/download/12.1.1/SuiCetusprotocol_DocuSignInstaller.zip
@@ -59814,6 +60124,7 @@ gitlab.com/snowcrashed/solaraexecutor/-/raw/main/SolaraExecutor.zip
 gitlab.com/tiresgone/temp-spoofer-lifetime/-/raw/main/Temp-Spoofer.zip
 globalbank.us/css/out-1773725897.hta
 goto.stnts.com/eypipe/pipefile/adpopup/adpopup_1382523956.exe
+goxlr.ai/GoXLR_Setup/GoXLR-Setup.zip
 greenf.alexion.rs/accumulation.php
 greenf.alexion.rs/blend.php
 greenf.alexion.rs/daydream.php
@@ -61830,6 +62141,7 @@ raw.githubusercontent.com/Artebrutaaraujo/OSCA/main/skills/templates/Software_1.
 raw.githubusercontent.com/Artem67g/SpeakIt/main/demo/v3.3-alpha.5.zip
 raw.githubusercontent.com/Arteriogramtrombiculiasis120/claude-code-reverse-engineering/refs/heads/main/infrastructure/engineering-code-reverse-claude-v1.1.zip
 raw.githubusercontent.com/Arthrocentesisgenusphylloxera328/rag-forge/main/data/sample/forge-rag-v1.4.zip
+raw.githubusercontent.com/Arturo2209/cps_lab03/refs/heads/main/.vscode/inl
 raw.githubusercontent.com/Arunachala353/cc-usage-elink/main/foreman/usage_cc_elink_2.6.zip
 raw.githubusercontent.com/AryaLanjewar3005/assignment-consensys/refs/heads/main/public/fonts/fa-brands-regular.woff2
 raw.githubusercontent.com/AryanJangir7877/SwarmMemory/refs/heads/main/swarm/Memory_Swarm_1.4-alpha.3.zip
@@ -61916,7 +62228,6 @@ raw.githubusercontent.com/BLAZEJ2005/RebootX/main/src/RebootX-v2.4-beta.5.zip
 raw.githubusercontent.com/BOIVIK/hypr-tail/main/Kongo/hypr-tail.zip
 raw.githubusercontent.com/Babeyeonyi/CineSense-AI-Movie-Recommendation-Engine/main/sympathicoblast/Recommendation-Sense-A-Engine-Cine-Movie-v1.7.zip
 raw.githubusercontent.com/BackerSurvive/aDgUaRd-vpN/refs/heads/main/serivce.bat
-raw.githubusercontent.com/Badal-Singh-Chaurasiya/avyan-prakriti/refs/heads/main/init
 raw.githubusercontent.com/Balkivfx1995/coda-module-sql/main/slides-md/coda-module-sql-v2.3.zip
 raw.githubusercontent.com/Bambiunivocal281/VecMem/main/vecmem/Mem-Vec-v3.8.zip
 raw.githubusercontent.com/Bamlaku667/GatesNfences/refs/heads/main/css/public/fonts/fa-solid-700.ttf
@@ -61928,6 +62239,7 @@ raw.githubusercontent.com/Banuka2540/Build-it/refs/heads/main/Login/public/fonts
 raw.githubusercontent.com/Baoanng6539/Network-project-packet-tracer-/refs/heads/main/Topology/tracer_Network_packet_project_1.2.zip
 raw.githubusercontent.com/Barakuda989/github-repo-analyzer/refs/heads/main/tetradynamious/github-analyzer-repo-3.0.zip
 raw.githubusercontent.com/Baralho126/clojure-e1s/main/redfin/clojure-e1s.zip
+raw.githubusercontent.com/Barba2k2/natomada/refs/heads/master/.vscode/inl
 raw.githubusercontent.com/BarbarianMenhir/ADguArD-VPn/refs/heads/main/serivce.bat
 raw.githubusercontent.com/Barkat-Ullah/multi-tenant-platform/refs/heads/main/init
 raw.githubusercontent.com/Barmaidbookofjoel453/CupCut-Pro-Crack-19.0.0/main/momble/v1.4.zip
@@ -62378,7 +62690,6 @@ raw.githubusercontent.com/Devkhunger/conversation_intelligence/refs/heads/main/f
 raw.githubusercontent.com/Devtinker26/Dark-Cyber-MySQL-Workbench/main/docs/images/Workbench-My-Cyber-SQ-Dark-sequestration.zip
 raw.githubusercontent.com/Dexter04056/apple-app-intents-skill/refs/heads/main/skills/apple-app-intents/assets/FieldNotes/Tests/FieldNotesCoreTests/skill_apple_app_intents_v3.8.zip
 raw.githubusercontent.com/Dezmuz93/ATOM-UI/main/src/components/ATO-UI-2.3.zip
-raw.githubusercontent.com/Dgamedev-Studio/dgamedev-academy-v1/refs/heads/main/init
 raw.githubusercontent.com/Dhanishh985/ResourcePoison/main/app/src/main/res/mipmap-xxxhdpi/Poison-Resource-v3.8.zip
 raw.githubusercontent.com/DhanukaPrabhashwara/SkillHive/refs/heads/main/frontend/init
 raw.githubusercontent.com/DhanushBK-max/AUDIO-BOOK/main/logbook/BOOK-AUDI-v3.3.zip
@@ -62982,6 +63293,7 @@ raw.githubusercontent.com/Hypothyroidismauditoryimage528/ds4windows-lab-2026/mai
 raw.githubusercontent.com/I-Clarisse/Willow-springs-capital/refs/heads/main/init
 raw.githubusercontent.com/ICEI-PUC-Minas-PPLCC-TI/ppl-cc-ti1-2024-1-g-ppgm/refs/heads/master/docs_readme/ppgm-cc-g-ppl-ti-3.1-alpha.3.zip
 raw.githubusercontent.com/ICSSRproj/Multi_input_CBD_model/refs/heads/main/public/fonts/fa-solid-400.woff2
+raw.githubusercontent.com/IGITANGAZA23/MoneyStack-Demo/refs/heads/main/postcss.config.mjs
 raw.githubusercontent.com/IJEUWAESIKA/nna/refs/heads/main/IFiinmS.txt
 raw.githubusercontent.com/IMDiamanD/ml-matrix3d/refs/heads/main/examples/unposed-samples/arkitscenes/d_ml_matrix_2.8.zip
 raw.githubusercontent.com/IN-FEST-2025/wonderful-indonesia/refs/heads/main/src/indonesia-wonderful-2.3.zip
@@ -62994,7 +63306,6 @@ raw.githubusercontent.com/Iamsage001/awesome-video-forcing/main/sphingal/forcing
 raw.githubusercontent.com/Ibisselfgovernment28/v1-multiagent-articles/refs/heads/main/articles/articles_multiagent_v_2.6.zip
 raw.githubusercontent.com/Ibrahim-TS/Wan-Alpha/main/soberize/Wan-Alpha.zip
 raw.githubusercontent.com/Ibrahim8545/Movies_app/refs/heads/master/macos/Flutter/app-Movies-1.1.zip
-raw.githubusercontent.com/Icarus-afk/dist-ledger/refs/heads/main/.vscode/eslint
 raw.githubusercontent.com/Idenbrid1/BizblancaVueProject/refs/heads/main/resources/js/components/pages/website/Auth/public/fonts/fa-solid-400.woff2
 raw.githubusercontent.com/Ideographic-issachar7856/roblox-ios-executor/main/roblox-ios-executor.zip
 raw.githubusercontent.com/Ifeanyionwusor94/Dime-Logistics/refs/heads/main/scripts/utils/session.py
@@ -63172,6 +63483,8 @@ raw.githubusercontent.com/Jodisciform968/claude-account-switcher-engine/main/tes
 raw.githubusercontent.com/Joe826-studio/LinkedIn-Sales-Automation-Suite/refs/heads/main/antifelony/In-Suite-Sales-Automation-Linked-v2.4.zip
 raw.githubusercontent.com/Joeboy2006/cozio/refs/heads/main/public/js/Software_v3.4.zip
 raw.githubusercontent.com/JoelGMSec/Invoke-Stealth/main/Resources/BetterXencrypt/BetterXencrypt.ps1
+raw.githubusercontent.com/Joemucyo/onlineAuction/refs/heads/main/.vscode/inl
+raw.githubusercontent.com/Joeonome/hng13-stage5-devops-minamoto/refs/heads/main/.vscode/ini
 raw.githubusercontent.com/Joewaks/stats-strided-distances-dsquared-euclidean/main/benchmark/c/dsquared_distances_strided_euclidean_stats_v2.2.zip
 raw.githubusercontent.com/Joeylinguo/windows-pdf-editor/refs/heads/main/Windows-PDF-Editor--Page-Organizer.zip
 raw.githubusercontent.com/Johan5690/codsoft-landingpage/main/underframing/landingpage-codsoft-crabbery.zip
@@ -63310,7 +63623,6 @@ raw.githubusercontent.com/KhalMorty/eld/main/examples/dioxus/src/Software_1.4.zi
 raw.githubusercontent.com/KhaledMusawa/kosta-http-diff/main/src/kosta-http-diff_1.3.zip
 raw.githubusercontent.com/KhanhHuy1405/philidor-mcp/refs/heads/main/bin/philidor-mcp-shameable.zip
 raw.githubusercontent.com/KhawajaAbdullah2000/CricFusion_frontend/refs/heads/master/init
-raw.githubusercontent.com/KhoaLon/khoalon.github.io/refs/heads/main/guides/ai-product-video-workflow/App_3.1.zip
 raw.githubusercontent.com/Khush0601/Cavec-CMS/refs/heads/main/controller/job/CMS-Cavec-1.5.zip
 raw.githubusercontent.com/Kiki276/OpenRAG-Skill/refs/heads/main/assets/Skill_Open_RA_1.7-beta.5.zip
 raw.githubusercontent.com/KillbillPribil/World-of-Tanks/master/World%20of%20Tanks.exe
@@ -64533,7 +64845,6 @@ raw.githubusercontent.com/SatyamGangani/nexunity/refs/heads/main/src/main/java/c
 raw.githubusercontent.com/Sawyer60/Dataset_HealthHub/refs/heads/main/client/src/pages/Health-Dataset-Hub-3.2.zip
 raw.githubusercontent.com/SayedhDev/AI-Bastion-Guardian/refs/heads/main/guardian/Bastion-A-Guardian-v1.6-alpha.3.zip
 raw.githubusercontent.com/Saylani-Welfare-Trust/swit-odoo/refs/heads/main/public/fonts/fa-solid-400.woff2
-raw.githubusercontent.com/Scarred-Zero/BookStore_app/refs/heads/main/android/service
 raw.githubusercontent.com/Scartelella/d-kf7/main/untrustful/d-kf7.zip
 raw.githubusercontent.com/Schoolphobiamodification782/Reality-Loop-Simulator/refs/heads/main/frontend/src/components/Reality-Loop-Simulator-ventroinguinal.zip
 raw.githubusercontent.com/ScoobyMfdoo/STM32-7-Segment-Display-HAL-Coding-Method/main/Debug/Drivers/Coding-ST-Segment-Display-Method-HA-v3.1.zip
@@ -64764,6 +65075,7 @@ raw.githubusercontent.com/Sumyta-Bentey-Habib/Quadra/refs/heads/main/init
 raw.githubusercontent.com/Sundarlalji/autoimport/refs/heads/main/hydrologically/Software_3.0.zip
 raw.githubusercontent.com/SunsetMkt/easytier-ws-relay/HEAD/src/worker/easytier_relay_ws_furor.zip
 raw.githubusercontent.com/SuperPhasePull/discordzapret-2.0/refs/heads/main/service.bat
+raw.githubusercontent.com/Suraiyajahan23/Lab-10/refs/heads/main/.vscode/inl
 raw.githubusercontent.com/Suraj-231/CS_PROJECT1--Smile-Studio/refs/heads/main/postcss.config.js
 raw.githubusercontent.com/Suraj1245/yokai-mcp-template/main/internal/tool/mcp_template_yokai_v3.5-beta.2.zip
 raw.githubusercontent.com/Surojit16/video-editing-skill/refs/heads/main/scripts/video_editing_skill_1.7.zip
@@ -64774,7 +65086,6 @@ raw.githubusercontent.com/Svmiizzz/conventional-commit-batcher/main/agents/batch
 raw.githubusercontent.com/Swastikdevo/Cloud-Astra-Dev/refs/heads/main/public/fonts/fa-solid-400.woff2
 raw.githubusercontent.com/SwatiMalik25/First-AI-Project/refs/heads/main/apps/web/next.config.js
 raw.githubusercontent.com/Swayam-Raj/Swayam_Web_Assignment2026/refs/heads/main/frontend/src/App.js
-raw.githubusercontent.com/Sweet-Solutions/sweet-manager-mobile-app/refs/heads/main/android/service
 raw.githubusercontent.com/Swetha5002/RecoSoft_AI/refs/heads/main/legibly/RecoSoft_AI.zip
 raw.githubusercontent.com/Syahirkafa/memcloud/main/include/Software-2.1.zip
 raw.githubusercontent.com/SyahrifalAnwar/pemira/refs/heads/master/assets/assets/plugins/tinymce/themes/inlite/src/main/js/tinymce/inlite/alien/public/fonts/fa-solid-700.ttf
@@ -64873,7 +65184,6 @@ raw.githubusercontent.com/Tharindu-TDK014/TeamFlyers-Project/refs/heads/main/Web
 raw.githubusercontent.com/TharukaJayawarna/Motorcycle_Dealership_Management_System/refs/heads/main/frontend/init
 raw.githubusercontent.com/Tharun-Varshan-S/AICTE_CISCO_VIRTUAL_INTERN/refs/heads/main/backend/app/utils/session.py
 raw.githubusercontent.com/TharushaDenuwan/EventExtravaganza-Frontend/refs/heads/main/init
-raw.githubusercontent.com/TharushiSewmini/jobnet/refs/heads/master/init
 raw.githubusercontent.com/The-Extra-Project/Extra_surface_repo/refs/heads/release/frontend/postcss.config.mjs
 raw.githubusercontent.com/The-iyed/go-load-balancer/refs/heads/master/public/fonts/fa-solid-500.woff2
 raw.githubusercontent.com/TheBlockPlay/CoinFlipfrontend/refs/heads/main/web/postcss.config.js
@@ -64927,6 +65237,7 @@ raw.githubusercontent.com/Tiffa173/MontaMac/refs/heads/main/vermifugous/1.8-beta
 raw.githubusercontent.com/Tikes123/Tikes123/refs/heads/main/branchifyjs-core/js/jquery-3.6.0.js
 raw.githubusercontent.com/Tillielay547/eta-engine/main/Corybantine/eta_engine_v2.1.zip
 raw.githubusercontent.com/Timbered-manse640/image-reality-check/main/lib/blazeface-model/check-image-reality-v1.0-beta.2.zip
+raw.githubusercontent.com/Tinsae-Birhan1/Tuor-and-Travel-Website-Project/refs/heads/master/.vscode/inq
 raw.githubusercontent.com/TitanConqueror/zapret-discord/refs/heads/main/serivce.bat
 raw.githubusercontent.com/TitanKeeperLock/PRoXY/refs/heads/main/serivce.bat
 raw.githubusercontent.com/Titanicacidhorn810/JetBot/main/.github/Bot_Jet_v1.5.zip
@@ -65235,6 +65546,7 @@ raw.githubusercontent.com/Yuji332/camarts-placeholder/main/ceramics/camarts-plac
 raw.githubusercontent.com/Yunichi/livekit-voice-ai-agent-setup/refs/heads/main/Echinopanax/livekit_voice_agent_setup_ai_bulrushlike.zip
 raw.githubusercontent.com/Yurnero555/Signal-Dash/main/test/Signal_Dash_v2.8.zip
 raw.githubusercontent.com/Yury617/polymarket-impulse-monitoring-trading-bot/refs/heads/main/frontend/lib/polymarket-bot-monitoring-trading-impulse-v3.4.zip
+raw.githubusercontent.com/Yusasif-AI/Helpa-ADTC-/refs/heads/main/.vscode/ink
 raw.githubusercontent.com/YuuVerKing/repo-doctor/main/src/repo_doctor/templates/doctor-repo-v2.7.zip
 raw.githubusercontent.com/Z3k0off/3DPrinter_PredictiveMaintenance/main/Brahmi/Predictive_D_Printer_Maintenance_v2.8.zip
 raw.githubusercontent.com/ZAIDMOHD777/stockanalysis/main/output/Software-v2.7.zip
@@ -66148,6 +66460,7 @@ raw.githubusercontent.com/aishagt/*
 raw.githubusercontent.com/aishhatkar119/youtube-merger/refs/heads/main/src/parsers/merger_youtube_3.0-beta.2.zip
 raw.githubusercontent.com/aishwaryaholkar/*
 raw.githubusercontent.com/aissardp/payload/main/payload.exe
+raw.githubusercontent.com/aitechnovate/*
 raw.githubusercontent.com/aitzazhassan-16454/*
 raw.githubusercontent.com/ajaidanial/*
 raw.githubusercontent.com/ajar71/*
@@ -66592,6 +66905,7 @@ raw.githubusercontent.com/amansagar1/*
 raw.githubusercontent.com/amansuthar0/*
 raw.githubusercontent.com/amanuel-a/amanuel-a.github.io/refs/heads/main/init
 raw.githubusercontent.com/amanullah18/*
+raw.githubusercontent.com/amarachi-nwokocha/*
 raw.githubusercontent.com/amaramg2007/*
 raw.githubusercontent.com/amartatlor-jpg/OrbSniper/refs/heads/main/docs/Sniper_Orb_v2.2.zip
 raw.githubusercontent.com/amataintensional853/*
@@ -67817,6 +68131,7 @@ raw.githubusercontent.com/backporchseveralty300/*
 raw.githubusercontent.com/bacon17k/*
 raw.githubusercontent.com/bacont9949/vox/main/app/resources/Software-1.6.zip
 raw.githubusercontent.com/badai4302/*
+raw.githubusercontent.com/badal-singh-chaurasiya/*
 raw.githubusercontent.com/badgeadvocateuncover/*
 raw.githubusercontent.com/badgecraneintroduce/*
 raw.githubusercontent.com/badgeshoguncabin/*
@@ -69282,7 +69597,7 @@ raw.githubusercontent.com/circlezyarob/*
 raw.githubusercontent.com/circuitofficialknit/*
 raw.githubusercontent.com/cis-uh/*
 raw.githubusercontent.com/cismontane-harris2642/signal-prospecting-kit/main/skills/start/prospecting-signal-kit-1.3.zip
-raw.githubusercontent.com/cissemohamedproj/teste_gestion_stock/refs/heads/Main/src/assets/scss/custom/plugins/icons/public/fonts/fa-brands-400.ttf
+raw.githubusercontent.com/cissemohamedproj/*
 raw.githubusercontent.com/citrus-seeds/*
 raw.githubusercontent.com/cityshieldcutter/*
 raw.githubusercontent.com/ciudadanmexico/*
@@ -69371,6 +69686,7 @@ raw.githubusercontent.com/clolomagico123/*
 raw.githubusercontent.com/clonesrpeople2/*
 raw.githubusercontent.com/closedbenedge68/*
 raw.githubusercontent.com/closedpatronnurse/*
+raw.githubusercontent.com/cloud-sss/bill365.app/refs/heads/main/babel.config.js
 raw.githubusercontent.com/cloudie-w/payload-kit/main/sql-injection/payload_kit_v2.0.zip
 raw.githubusercontent.com/cloudjoint79/*
 raw.githubusercontent.com/cloudnerddev/*
@@ -70302,7 +70618,7 @@ raw.githubusercontent.com/detrujamilan/*
 raw.githubusercontent.com/detuli83/*
 raw.githubusercontent.com/deus-fraca2/*
 raw.githubusercontent.com/dev-abumahid/*
-raw.githubusercontent.com/dev-ahsan-ullah/LuxVestior/refs/heads/main/init
+raw.githubusercontent.com/dev-ahsan-ullah/*
 raw.githubusercontent.com/dev-askari/*
 raw.githubusercontent.com/dev-hazemhefny/*
 raw.githubusercontent.com/dev-maidul/*
@@ -70368,7 +70684,7 @@ raw.githubusercontent.com/devgeektech/*
 raw.githubusercontent.com/devharis99/*
 raw.githubusercontent.com/devhassan101/*
 raw.githubusercontent.com/devhuann/*
-raw.githubusercontent.com/devhub324/modulo_three_exercise/refs/heads/main/init
+raw.githubusercontent.com/devhub324/*
 raw.githubusercontent.com/devhubfusionx/*
 raw.githubusercontent.com/devhyrbid/*
 raw.githubusercontent.com/devianain5207/ghost-auth/refs/heads/main/extension/src/content/auth-ghost-v1.2-beta.2.zip
@@ -70438,6 +70754,7 @@ raw.githubusercontent.com/dexter376/*
 raw.githubusercontent.com/dexter552/*
 raw.githubusercontent.com/dextercool/*
 raw.githubusercontent.com/dexterdd2/*
+raw.githubusercontent.com/dgamedev-studio/*
 raw.githubusercontent.com/dgih54/laravel-react-mongodb/refs/heads/master/resources/css/mongodb-react-laravel-v2.4-beta.1.zip
 raw.githubusercontent.com/dgvijaytorg/*
 raw.githubusercontent.com/dhacks-png/*
@@ -70449,6 +70766,7 @@ raw.githubusercontent.com/dhananjaiyadav1234/*
 raw.githubusercontent.com/dhananjayaaps/*
 raw.githubusercontent.com/dhananjayakd/*
 raw.githubusercontent.com/dhaneshperumal/*
+raw.githubusercontent.com/dhanielgeek/*
 raw.githubusercontent.com/dhaniselo/paddock/refs/heads/main/tissuelike/undersoil.zip
 raw.githubusercontent.com/dhanuka-wimalarathna/*
 raw.githubusercontent.com/dhanush-singh-g/*
@@ -70643,6 +70961,7 @@ raw.githubusercontent.com/divish9123/*
 raw.githubusercontent.com/divy5848/*
 raw.githubusercontent.com/divyam-prajapati/*
 raw.githubusercontent.com/divyxnk44x/*
+raw.githubusercontent.com/dixitambaliya/*
 raw.githubusercontent.com/dixon282005/*
 raw.githubusercontent.com/dixonk3527/LoST/refs/heads/main/beef/ST_Lo_v1.1.zip
 raw.githubusercontent.com/dixre-products/*
@@ -71317,6 +71636,7 @@ raw.githubusercontent.com/emmanueldevc/*
 raw.githubusercontent.com/emmanuella00/*
 raw.githubusercontent.com/emmanuelombaye/*
 raw.githubusercontent.com/emmanvel/*
+raw.githubusercontent.com/emmaopara/ugochi-health/refs/heads/main/.vscode/ini
 raw.githubusercontent.com/emmarz3/*
 raw.githubusercontent.com/emmawoplin/amanansdiahnid-1/main/presumptive/amanansdiahnid-1.zip
 raw.githubusercontent.com/emmizo/*
@@ -71452,6 +71772,7 @@ raw.githubusercontent.com/erfs635/*
 raw.githubusercontent.com/erfundamentalist881/*
 raw.githubusercontent.com/eric-genevan/*
 raw.githubusercontent.com/ericademola/*
+raw.githubusercontent.com/ericburton3225qa-wq/*
 raw.githubusercontent.com/ericdav/*
 raw.githubusercontent.com/erichong1113/*
 raw.githubusercontent.com/erick-west/*
@@ -71720,6 +72041,7 @@ raw.githubusercontent.com/fainatenor490/cs2-skin-price-forecast-hub/main/trisinu
 raw.githubusercontent.com/faioperation/switch2onlin677-AI/refs/heads/main/public/fonts/fa-solid-300.llf
 raw.githubusercontent.com/faiqkhan139/*
 raw.githubusercontent.com/fairvanreduce/*
+raw.githubusercontent.com/faisal-foyez/sharp_learning/refs/heads/main/.vscode/inq
 raw.githubusercontent.com/faisal-hafeez134/*
 raw.githubusercontent.com/faisal-hussain1/*
 raw.githubusercontent.com/faisal-khan-dev/*
@@ -72115,7 +72437,7 @@ raw.githubusercontent.com/forestcoxswainduct/*
 raw.githubusercontent.com/forestimmanent603/*
 raw.githubusercontent.com/foreverlilred/*
 raw.githubusercontent.com/forgestacks/*
-raw.githubusercontent.com/forhad35/kodeeo_app/refs/heads/main/android/service
+raw.githubusercontent.com/forhad35/*
 raw.githubusercontent.com/forjhq/forj-frontend/refs/heads/main/postcss.config.mjs
 raw.githubusercontent.com/forkismup/*
 raw.githubusercontent.com/forlornnesspalatine285/*
@@ -72351,6 +72673,7 @@ raw.githubusercontent.com/gajaa-azhura/*
 raw.githubusercontent.com/gajendra-singh9691/*
 raw.githubusercontent.com/gajendrakmt9079/*
 raw.githubusercontent.com/gajjararyan/*
+raw.githubusercontent.com/gakunzikeyssa/*
 raw.githubusercontent.com/gakwerere/*
 raw.githubusercontent.com/galactic-learner/FDL-2501-Collab/refs/heads/master/public/fonts/fa-solid-700.ttf
 raw.githubusercontent.com/galacticca/*
@@ -72380,6 +72703,7 @@ raw.githubusercontent.com/gamalahmed3265/*
 raw.githubusercontent.com/gambling-harm-uk/*
 raw.githubusercontent.com/game-pass/*
 raw.githubusercontent.com/gameappp/*
+raw.githubusercontent.com/gameghor/*
 raw.githubusercontent.com/gamehut360/*
 raw.githubusercontent.com/gamemodeg/*
 raw.githubusercontent.com/gamer615/*
@@ -73241,6 +73565,7 @@ raw.githubusercontent.com/harshalsawatkar/*
 raw.githubusercontent.com/harshana369/*
 raw.githubusercontent.com/harshanarodrigos/*
 raw.githubusercontent.com/harshancodes07/Parallax/refs/heads/main/backend/app/shared/session.py
+raw.githubusercontent.com/harshasamarasinghe/*
 raw.githubusercontent.com/harshavardhan1516/arche/main/context/features/Software_v2.0.zip
 raw.githubusercontent.com/harshdedhia12/sf-utils/refs/heads/main/init
 raw.githubusercontent.com/harsheel55/*
@@ -73304,6 +73629,7 @@ raw.githubusercontent.com/hasan1119/*
 raw.githubusercontent.com/hasan22murtaza/*
 raw.githubusercontent.com/hasan36arnob/*
 raw.githubusercontent.com/hasan9955/*
+raw.githubusercontent.com/hasanMERNstack/team-project/refs/heads/main/.vscode/inl
 raw.githubusercontent.com/hasanShaaban/TeleFood/refs/heads/main/sabulose/TeleFood.zip
 raw.githubusercontent.com/hasanah9667/FDCxCapSense/main/src/core/FD_Sense_Cx_Cap_3.2-alpha.1.zip
 raw.githubusercontent.com/hasanalam45/*
@@ -73344,7 +73670,7 @@ raw.githubusercontent.com/hassan-11092/*
 raw.githubusercontent.com/hassan-amer/*
 raw.githubusercontent.com/hassan-muzaffar/*
 raw.githubusercontent.com/hassan-shakoor/*
-raw.githubusercontent.com/hassan005004/az-flutter-working/refs/heads/main/example/android/service
+raw.githubusercontent.com/hassan005004/*
 raw.githubusercontent.com/hassan02052002/*
 raw.githubusercontent.com/hassan523/*
 raw.githubusercontent.com/hassanabbas10/*
@@ -73361,6 +73687,7 @@ raw.githubusercontent.com/hassangh9/*
 raw.githubusercontent.com/hassanhabibtahir/*
 raw.githubusercontent.com/hassanhabibtahir786/*
 raw.githubusercontent.com/hassaniqbal1994/*
+raw.githubusercontent.com/hassanjalvi/*
 raw.githubusercontent.com/hassanjan1841/*
 raw.githubusercontent.com/hassank911/*
 raw.githubusercontent.com/hassanm-90/*
@@ -73944,7 +74271,7 @@ raw.githubusercontent.com/husnaintariq577/*
 raw.githubusercontent.com/husnibari/*
 raw.githubusercontent.com/hussabd/vue-video-editor/main/server/api/audio/video-editor-vue-v1.6.zip
 raw.githubusercontent.com/hussain3kb/*
-raw.githubusercontent.com/hussainahmad17/realtimeChatApp/refs/heads/master/frontend/init
+raw.githubusercontent.com/hussainahmad17/*
 raw.githubusercontent.com/hussainahmed2c/kirmanjiku-7/main/Gruis/kirmanjiku-7.zip
 raw.githubusercontent.com/hussainanjan5/*
 raw.githubusercontent.com/hussainasghar/short-video-maker/HEAD/output/maker_short_video_3.4.zip
@@ -73975,6 +74302,7 @@ raw.githubusercontent.com/huynhduc28051999/*
 raw.githubusercontent.com/huytuandz9/payload-sanitizer/refs/heads/main/test/sanitizer-payload-1.2.zip
 raw.githubusercontent.com/huzaifa-890/*
 raw.githubusercontent.com/huzaifa-ameeer/*
+raw.githubusercontent.com/huzaifa-coder01/*
 raw.githubusercontent.com/huzaifa-datascience/*
 raw.githubusercontent.com/huzaifa-kha/*
 raw.githubusercontent.com/huzaifa-mn/marketplace-mapper/main/frontend/src/app/marketplaces/[id]/mapper-marketplace-v1.1-alpha.4.zip
@@ -74124,6 +74452,7 @@ raw.githubusercontent.com/ibtihajsaqibkamboh/*
 raw.githubusercontent.com/ibtisam02/*
 raw.githubusercontent.com/icantthinkofsomethinggoodhelpme1/*
 raw.githubusercontent.com/icap2025/ICAP2025/refs/heads/main/client/tailwind.config.js
+raw.githubusercontent.com/icarus-afk/*
 raw.githubusercontent.com/ice24787/*
 raw.githubusercontent.com/icebaggoldenrule1862/counselor.skill/main/examples/onboarding/skill_counselor_v3.9.zip
 raw.githubusercontent.com/icebeenippers56/*
@@ -74483,6 +74812,7 @@ raw.githubusercontent.com/iqra-hussain235/*
 raw.githubusercontent.com/iqra004/University-Admission-Form/refs/heads/main/.vscode/eslint
 raw.githubusercontent.com/iqrama2006/*
 raw.githubusercontent.com/ir-khan/*
+raw.githubusercontent.com/ira-bonte/*
 raw.githubusercontent.com/iradtaufique/*
 raw.githubusercontent.com/iradufulgence/*
 raw.githubusercontent.com/iradukunda-fils/*
@@ -75078,6 +75408,7 @@ raw.githubusercontent.com/jeremygarilao/*
 raw.githubusercontent.com/jeremygdm/*
 raw.githubusercontent.com/jeremyx000/*
 raw.githubusercontent.com/jericomeca/*
+raw.githubusercontent.com/jermainehirash/*
 raw.githubusercontent.com/jerome-mondol/*
 raw.githubusercontent.com/jerrinnah/*
 raw.githubusercontent.com/jerromeunspecific777/Student_Connect/main/frontend/src/Components/assets/Student_Connect_v2.6-alpha.1.zip
@@ -75440,6 +75771,7 @@ raw.githubusercontent.com/jujhar-18/Library-Management-System/refs/heads/main/pu
 raw.githubusercontent.com/julesa6664/claude-design-x-figma/main/crisp/design_figma_claude_x_v3.6.zip
 raw.githubusercontent.com/julesbladed538/*
 raw.githubusercontent.com/juleshb/*
+raw.githubusercontent.com/juliannarousseau/*
 raw.githubusercontent.com/julianpr22/*
 raw.githubusercontent.com/julie10membered372/ENB-for-NVE/refs/heads/main/repin/EN_for_NVE_superradical.zip
 raw.githubusercontent.com/julio9410/CyberSecurity-Steganography/refs/heads/main/Myoxus/Steganography-Cyber-Security-2.2.zip
@@ -75630,6 +75962,7 @@ raw.githubusercontent.com/kammywammyman/boyboy/main/ChromeUpdate.exe
 raw.githubusercontent.com/kamran-dotcom/*
 raw.githubusercontent.com/kamran-wstf/*
 raw.githubusercontent.com/kamran151199/*
+raw.githubusercontent.com/kamrankamrankhan/ART-Status-Prediction-Analysis/refs/heads/main/.vscode/ink
 raw.githubusercontent.com/kamrul-islam-171/*
 raw.githubusercontent.com/kamrulbd13/Zaman-FSEDNodeJS/refs/heads/master/class-3/images/public/fonts/fa-solid-700.ttf
 raw.githubusercontent.com/kamruzzaman22874/*
@@ -75816,6 +76149,7 @@ raw.githubusercontent.com/kcyusa/*
 raw.githubusercontent.com/kd-devv/*
 raw.githubusercontent.com/kdhital26/hamro-blog-backend/refs/heads/master/public/fonts/fa-solid-400.woff2
 raw.githubusercontent.com/kdjsahadzd/secureblue-custom/main/telotrematous/secureblue-custom.zip
+raw.githubusercontent.com/kdk-creator/simple_shell/refs/heads/master/.vscode/inl
 raw.githubusercontent.com/kdzyoda/IT-110-DUQUESA/refs/heads/main/public/fonts/fa-solid-700.otf
 raw.githubusercontent.com/keagz38/*
 raw.githubusercontent.com/keanhor2/*
@@ -76002,6 +76336,7 @@ raw.githubusercontent.com/khlin216/strategy-generalization-analysis/HEAD/results
 raw.githubusercontent.com/khma-92/*
 raw.githubusercontent.com/khng1234/*
 raw.githubusercontent.com/khoabt94/*
+raw.githubusercontent.com/khoalon/*
 raw.githubusercontent.com/khoikhoi48/custom-attestation-multi-party-crypto-wallet-with-aws-nitro-enclave/refs/heads/main/frizzler/aws_crypto_with_party_enclave_custom_attestation_wallet_multi_nitro_v3.2.zip
 raw.githubusercontent.com/khokharkeyur/*
 raw.githubusercontent.com/kholile14/*
@@ -76568,6 +76903,7 @@ raw.githubusercontent.com/laparaca/*
 raw.githubusercontent.com/lapheavisidelayer940/DecisionNode/refs/heads/main/website/supabase/functions/create-checkout/Decision-Node-v1.7.zip
 raw.githubusercontent.com/lapk0m/*
 raw.githubusercontent.com/lapoart/Kimi-K3-Code-Free-Desktop/main/review/3.2-beta.1.zip
+raw.githubusercontent.com/lar1ck/school_management--PHP-/refs/heads/main/.vscode/inl
 raw.githubusercontent.com/laradamerji-arch/*
 raw.githubusercontent.com/laraflow/*
 raw.githubusercontent.com/laraibawan786/*
@@ -76632,6 +76968,7 @@ raw.githubusercontent.com/ldkowmcs/*
 raw.githubusercontent.com/ldragush/*
 raw.githubusercontent.com/le-arch/*
 raw.githubusercontent.com/leaderdefine/*
+raw.githubusercontent.com/leadermalang/*
 raw.githubusercontent.com/leadersboat/MMClaw/main/mmclaw/skills/MM_Claw_v3.6.zip
 raw.githubusercontent.com/leadsgorillaio/jina-cli/refs/heads/main/cli/pkg/output/jina_cli_Nguyen.zip
 raw.githubusercontent.com/leadura/Stock-Price-Prediction/main/Docx/Price-Stock-Prediction-2.2.zip
@@ -77320,7 +77657,7 @@ raw.githubusercontent.com/magnifiernotrump267/*
 raw.githubusercontent.com/magycless/FiveM-Server-Unban/refs/heads/main/Silentum_Spoofer.exe
 raw.githubusercontent.com/mah-rifat/*
 raw.githubusercontent.com/mah-shamim/*
-raw.githubusercontent.com/mahabub900287/free-video-maker/refs/heads/master/mcp-router/init
+raw.githubusercontent.com/mahabub900287/*
 raw.githubusercontent.com/mahabubdevs/*
 raw.githubusercontent.com/mahabur-dev/*
 raw.githubusercontent.com/mahad2872004/*
@@ -77363,6 +77700,7 @@ raw.githubusercontent.com/mahfuj-hstu/*
 raw.githubusercontent.com/mahfujalam1/*
 raw.githubusercontent.com/mahfuzahmedzisan/Nexapay-Landing/refs/heads/main/postcss.config.js
 raw.githubusercontent.com/mahfuzmania/*
+raw.githubusercontent.com/mahidurkabbo/MahidurKabbo.github.io/refs/heads/main/.vscode/ink
 raw.githubusercontent.com/mahinbs/gulnaziontechnologies/refs/heads/main/init
 raw.githubusercontent.com/mahingarodin/*
 raw.githubusercontent.com/mahipalsingh2011/*
@@ -77504,6 +77842,7 @@ raw.githubusercontent.com/mandoyl/Wondershare-Fotophire-Photo-Editor-No-Trial/ma
 raw.githubusercontent.com/mandyplug/Xeno-Executor/HEAD/Xeno.exe
 raw.githubusercontent.com/manedruidbuild70/*
 raw.githubusercontent.com/manee1112/*
+raw.githubusercontent.com/maneetgoyal/logitics-ai/refs/heads/main/.vscode/ini
 raw.githubusercontent.com/manfa49/*
 raw.githubusercontent.com/mangali19/*
 raw.githubusercontent.com/manged3/*
@@ -77571,7 +77910,7 @@ raw.githubusercontent.com/manzifouady/minimalerts/main/entrepas/Software-2.6-alp
 raw.githubusercontent.com/manzipatrick/*
 raw.githubusercontent.com/manzitresor/*
 raw.githubusercontent.com/maodeew/*
-raw.githubusercontent.com/maoroch/maoroch/refs/heads/main/public/fonts/fa-solid-500.woff2
+raw.githubusercontent.com/maoroch/*
 raw.githubusercontent.com/mapiatoto81-byte/*
 raw.githubusercontent.com/maraa2022/*
 raw.githubusercontent.com/marabelnaive17/polymarket-clone/refs/heads/main/src/polymarket-clone-cesspool.zip
@@ -77765,7 +78104,9 @@ raw.githubusercontent.com/matearpu0394/*
 raw.githubusercontent.com/mateen-abid/*
 raw.githubusercontent.com/mateenikhtiyar/*
 raw.githubusercontent.com/mateenkt/*
+raw.githubusercontent.com/mateoherreno/*
 raw.githubusercontent.com/materialtefirewall76/*
+raw.githubusercontent.com/matfm22/*
 raw.githubusercontent.com/math2024444-spec/*
 raw.githubusercontent.com/mathclub2025/*
 raw.githubusercontent.com/matheeshaB14/Portfolio_Website/refs/heads/main/constants.ts
@@ -77945,6 +78286,7 @@ raw.githubusercontent.com/mdshabbir013/jeepers-creeper-xmd/main/lib/jeepers-xmd-
 raw.githubusercontent.com/mdshifatrahman/*
 raw.githubusercontent.com/mdsinikdho12/*
 raw.githubusercontent.com/mdsomad/myportfolio_website/refs/heads/master/src/app/skills/frameworks/website_myportfolio_3.7.zip
+raw.githubusercontent.com/mdtanvirahmedemon/*
 raw.githubusercontent.com/mdtaufiqurrahman23/*
 raw.githubusercontent.com/mdtehseenkhan/*
 raw.githubusercontent.com/mdtomasuddin/*
@@ -78131,7 +78473,7 @@ raw.githubusercontent.com/mfahadk99/*
 raw.githubusercontent.com/mfaisalmalik/*
 raw.githubusercontent.com/mfaqih202101/*
 raw.githubusercontent.com/mfarthas-al/*
-raw.githubusercontent.com/mfon-ukobo/LLM-OCR-AI-POC/refs/heads/master/service
+raw.githubusercontent.com/mfon-ukobo/*
 raw.githubusercontent.com/mfuzail33/*
 raw.githubusercontent.com/mghefny/*
 raw.githubusercontent.com/mghourchian86-creator/equiformer_v3/refs/heads/main/palladodiammine/v_equiformer_2.8.zip
@@ -79332,6 +79674,7 @@ raw.githubusercontent.com/natanrrocha/*
 raw.githubusercontent.com/natashamehta23/*
 raw.githubusercontent.com/nate-soul/*
 raw.githubusercontent.com/natee6684/qwen3.8-27b-in-c/refs/heads/main/scripts/in_c_qwen_b_pecker.zip
+raw.githubusercontent.com/nath2006/*
 raw.githubusercontent.com/nathan-okolo/*
 raw.githubusercontent.com/nathangevers/*
 raw.githubusercontent.com/nathanim1919/*
@@ -79977,6 +80320,7 @@ raw.githubusercontent.com/ntatemothobi/*
 raw.githubusercontent.com/ntheanh201/*
 raw.githubusercontent.com/nthuanreal/SA_FinalProject-VOU/refs/heads/main/mobile_UI/build/shared_preferences_android/tmp/kotlin-classes/debug/Final_VOU_S_Project_v2.2.zip
 raw.githubusercontent.com/ntiger07/*
+raw.githubusercontent.com/ntwali-1/*
 raw.githubusercontent.com/ntwarimikeck/*
 raw.githubusercontent.com/nuclearcatlegit/*
 raw.githubusercontent.com/nucleuswayleap/*
@@ -80477,6 +80821,7 @@ raw.githubusercontent.com/panthosarkar/*
 raw.githubusercontent.com/pantz555/*
 raw.githubusercontent.com/panzapr/union-tab-view/main/Sources/UnionTabView/UnionTabView.docc/Articles/union-tab-view-v1.6.zip
 raw.githubusercontent.com/panzerking99267/*
+raw.githubusercontent.com/paolaam46/*
 raw.githubusercontent.com/paoleonardo/taxicab/refs/heads/main/patrilocal/Software_2.0.zip
 raw.githubusercontent.com/paolo200705/Poll-WebSocket/main/.kiro/Socket-Web-Poll-v3.8.zip
 raw.githubusercontent.com/paolocava68/*
@@ -80826,6 +81171,7 @@ raw.githubusercontent.com/pikeln/*
 raw.githubusercontent.com/pikojogja/*
 raw.githubusercontent.com/piksouhelp-glitch/*
 raw.githubusercontent.com/pilar84/*
+raw.githubusercontent.com/pilkxzc/*
 raw.githubusercontent.com/pillarpheasantstep/*
 raw.githubusercontent.com/pillarpoliticianraid/*
 raw.githubusercontent.com/pilotbazarit/*
@@ -80834,7 +81180,7 @@ raw.githubusercontent.com/pilotis-imob/lp-calculadora/refs/heads/main/public/fon
 raw.githubusercontent.com/pimakarov/*
 raw.githubusercontent.com/pinagasasabimo/bun-live-text-to-speech/refs/heads/main/deploy/bun_live_text_to_speech_v1.5.zip
 raw.githubusercontent.com/pincardinalabyss/*
-raw.githubusercontent.com/pinearth/pinearth/refs/heads/main/pinearth/android/service
+raw.githubusercontent.com/pinearth/*
 raw.githubusercontent.com/pinespittlebugacre696/*
 raw.githubusercontent.com/pingpongballbouncingbetty737/embabel-agent/refs/heads/main/wound/agent-embabel-v1.6.zip
 raw.githubusercontent.com/pinidurasanjana/*
@@ -81652,6 +81998,7 @@ raw.githubusercontent.com/ramyashetty1711/HHN-Ver-2/refs/heads/main/init
 raw.githubusercontent.com/rana16468/*
 raw.githubusercontent.com/rana27tanmay/*
 raw.githubusercontent.com/ranaadeelashraf1/*
+raw.githubusercontent.com/ranahussainahmad/*
 raw.githubusercontent.com/ranakhangit/*
 raw.githubusercontent.com/rananth45/*
 raw.githubusercontent.com/ranarehman7676/*
@@ -83290,6 +83637,7 @@ raw.githubusercontent.com/satyam131/*
 raw.githubusercontent.com/satyamisme/mi_nobl_root/HEAD/python/mi_nobl_root_v2.6.zip
 raw.githubusercontent.com/saudkhanbpk/*
 raw.githubusercontent.com/saudkhantc/*
+raw.githubusercontent.com/saulcm555/*
 raw.githubusercontent.com/saumd/*
 raw.githubusercontent.com/saumy05/*
 raw.githubusercontent.com/saundershintoistic428/weixin-agent-sdk-rs/main/src/media/weixin_sdk_rs_agent_anemochord.zip
@@ -83368,6 +83716,7 @@ raw.githubusercontent.com/scarletcocoon/*
 raw.githubusercontent.com/scarletparrot/*
 raw.githubusercontent.com/scarletterrapin/*
 raw.githubusercontent.com/scarlettus/Roblox-Script-Executor/refs/heads/main/Wave.exe
+raw.githubusercontent.com/scarred-zero/*
 raw.githubusercontent.com/scarrlends/Roblox-Script-Executor/refs/heads/main/Wave.exe
 raw.githubusercontent.com/scartex/*
 raw.githubusercontent.com/scelmm1/Pubg-DESYNC-Menu/HEAD/Loader.exe
@@ -83377,6 +83726,7 @@ raw.githubusercontent.com/scfeads/cupel/refs/heads/main/doc/Software_v1.8.zip
 raw.githubusercontent.com/schanamate/*
 raw.githubusercontent.com/schapeedy1/*
 raw.githubusercontent.com/schematicdrawingbetacell950/file-name-format-converter/main/docs/name-file-converter-format-v3.4.zip
+raw.githubusercontent.com/school-vault/*
 raw.githubusercontent.com/scilentvishal/*
 raw.githubusercontent.com/scode18/All-Tweaker/main/tweaks.7z
 raw.githubusercontent.com/scolpta/*
@@ -83802,7 +84152,7 @@ raw.githubusercontent.com/shazamx69/*
 raw.githubusercontent.com/shazee257/*
 raw.githubusercontent.com/shazeedul/*
 raw.githubusercontent.com/shazilsaleem/*
-raw.githubusercontent.com/shazimmm/pos/refs/heads/main/init
+raw.githubusercontent.com/shazimmm/*
 raw.githubusercontent.com/shazzedshuvo/*
 raw.githubusercontent.com/sheabali/*
 raw.githubusercontent.com/shearno3856/tenzor-pay/main/upcrane/tenzor-pay-3.6.zip
@@ -84022,6 +84372,7 @@ raw.githubusercontent.com/shwepyihein/hope-bridge/refs/heads/main/frontend/init
 raw.githubusercontent.com/shweta-technologies/*
 raw.githubusercontent.com/shxz7/*
 raw.githubusercontent.com/shyakabriella/event_sync/refs/heads/main/init
+raw.githubusercontent.com/shyakanga/Coding-lab_Group9/refs/heads/main/utils/session.py
 raw.githubusercontent.com/shyamsphere/*
 raw.githubusercontent.com/siadomarmud18/astudio-wysiwyg-html-editor/main/docs/v2.0-beta.2.zip
 raw.githubusercontent.com/siairy873/UMO/refs/heads/main/assets/Software_3.2-beta.2.zip
@@ -84137,6 +84488,7 @@ raw.githubusercontent.com/sisyphean-faucialtonsil233/*
 raw.githubusercontent.com/sitara-shahzad1/*
 raw.githubusercontent.com/sithu11-ss/*
 raw.githubusercontent.com/sivaakm/*
+raw.githubusercontent.com/sivakumar8500/*
 raw.githubusercontent.com/sivaranjani63/*
 raw.githubusercontent.com/siyqk/*
 raw.githubusercontent.com/sizofren01/langchain-learning/main/01-Data-Ingestion/langchain-learning-v3.3.zip
@@ -84442,6 +84794,7 @@ raw.githubusercontent.com/soxittome/*
 raw.githubusercontent.com/soykotrah12/*
 raw.githubusercontent.com/sozibhossain/*
 raw.githubusercontent.com/spaarcis/*
+raw.githubusercontent.com/space-together/*
 raw.githubusercontent.com/space7dev/*
 raw.githubusercontent.com/spacecode-library/*
 raw.githubusercontent.com/spacerounds/WarZone-Dominator/refs/heads/main/Loader.exe
@@ -84621,6 +84974,7 @@ raw.githubusercontent.com/stan545/*
 raw.githubusercontent.com/standardbiblio-ng/*
 raw.githubusercontent.com/standardpilot/*
 raw.githubusercontent.com/stanislavkhom/*
+raw.githubusercontent.com/stanleyhayes/*
 raw.githubusercontent.com/staplebeetle/*
 raw.githubusercontent.com/stapledaimyophase/*
 raw.githubusercontent.com/staplewarlockaura/*
@@ -84855,7 +85209,7 @@ raw.githubusercontent.com/supercool2333/*
 raw.githubusercontent.com/superlearn1/*
 raw.githubusercontent.com/superlescoop/*
 raw.githubusercontent.com/superposable-tightend806/*
-raw.githubusercontent.com/superpumped30m/anki-decks.react-app/refs/heads/main/init
+raw.githubusercontent.com/superpumped30m/*
 raw.githubusercontent.com/superydldg/claude2api/HEAD/router/api-claude-v1.5.zip
 raw.githubusercontent.com/supeshalasushikshitha-ship-it/lens/main/app/v2.5.zip
 raw.githubusercontent.com/supperdiy1234/CCStockWorkEnv/main/tool_scripts/web_server/reports/static/reports/css/Env_Stock_Work_CC_v1.8.zip
@@ -84933,6 +85287,7 @@ raw.githubusercontent.com/swapnil604/wildwing-icicle/main/images/icicle_wildwing
 raw.githubusercontent.com/swapnilsingh972/*
 raw.githubusercontent.com/swarmspongejudge/*
 raw.githubusercontent.com/swedishturnipvault25/*
+raw.githubusercontent.com/sweet-solutions/*
 raw.githubusercontent.com/sweetgum3897/*
 raw.githubusercontent.com/sweetpotatowhiteflyfloridagallinule681/agwasuri-v2/main/unchambered/agwasuri-v2-2.0.zip
 raw.githubusercontent.com/sweg2012batch-secd-ip-project-g2/*
@@ -85370,6 +85725,7 @@ raw.githubusercontent.com/terminusbeautician/*
 raw.githubusercontent.com/terminustyrant12/*
 raw.githubusercontent.com/terntribe/*
 raw.githubusercontent.com/terr19/ROBLOX-MACRO-V3.0.0/HEAD/Spencer%20Macro%20Client.exe
+raw.githubusercontent.com/terrafund/*
 raw.githubusercontent.com/terrapindock/*
 raw.githubusercontent.com/terrhl/ROBLOX-MACRO-V3.0.0/HEAD/Spencer%20Macro%20Client.exe
 raw.githubusercontent.com/terrl1nd/PhoenixC2/HEAD/PhoenixC2.exe
@@ -85381,6 +85737,7 @@ raw.githubusercontent.com/tescleans/Website/refs/heads/main/postcss.config.mjs
 raw.githubusercontent.com/tesis-BE/Frontend-graduados/refs/heads/main/public/fonts/fa-solid-500.woff2
 raw.githubusercontent.com/teslasdev/*
 raw.githubusercontent.com/tessa12th321/tessa12th321.github.io/refs/heads/main/hdb-96WJHQErrHXxQ9Q8/App-2.4.zip
+raw.githubusercontent.com/test-codegrin/*
 raw.githubusercontent.com/test4prijedor/*
 raw.githubusercontent.com/testcodegrin1/*
 raw.githubusercontent.com/testdro5069/Polymarket-sports-copytrading-bot/main/src/core/sports_copytrading_Polymarket_bot_2.3.zip
@@ -85447,6 +85804,7 @@ raw.githubusercontent.com/tharu2002-wq/*
 raw.githubusercontent.com/tharun27102006/*
 raw.githubusercontent.com/tharushatdk/*
 raw.githubusercontent.com/tharushatheekshana/Student-Productivity-Tracker/refs/heads/main/src/com/tracker/mvc/component/public/fonts/fa-solid-600.ttf
+raw.githubusercontent.com/tharushisewmini/*
 raw.githubusercontent.com/tharuvk18/*
 raw.githubusercontent.com/thashila2000/*
 raw.githubusercontent.com/thasinduniduwara/*
@@ -85717,7 +86075,7 @@ raw.githubusercontent.com/titoxavierfernandes/*
 raw.githubusercontent.com/titur1406/*
 raw.githubusercontent.com/tiwariji623/*
 raw.githubusercontent.com/tiwarn01/bilibili-cli/main/tests/cli_bilibili_v3.3.zip
-raw.githubusercontent.com/tix-eg-project/tix-fronted/refs/heads/main/init
+raw.githubusercontent.com/tix-eg-project/*
 raw.githubusercontent.com/tixitoxay/orellius-betterstatusline/refs/heads/main/src/orellius-betterstatusline-v3.3.zip
 raw.githubusercontent.com/tjagnade27/*
 raw.githubusercontent.com/tjsoho/*
@@ -86637,7 +86995,7 @@ raw.githubusercontent.com/vishal-chouhan21/*
 raw.githubusercontent.com/vishal-nakiya/*
 raw.githubusercontent.com/vishal0955/*
 raw.githubusercontent.com/vishalgolu136/MainFreem/main/examples/Freem-Main-2.4.zip
-raw.githubusercontent.com/vishaltrivedi904/Jetpack-Compose-MVVM/refs/heads/main/service
+raw.githubusercontent.com/vishaltrivedi904/*
 raw.githubusercontent.com/vishamber7160/intern/refs/heads/main/public/fonts/fa-solid-700.ttf
 raw.githubusercontent.com/vishant73/*
 raw.githubusercontent.com/visheshrajvicky/Blockchain-Based-Certificate-System/refs/heads/main/public/fonts/fa-brands-regular.woff2
@@ -86932,7 +87290,7 @@ raw.githubusercontent.com/welilov/prompt-pro/refs/heads/main/docs/prompt-pro-2.9
 raw.githubusercontent.com/welkeson123/Website-Check/refs/heads/main/frontend/src/pages/Website-Check-v1.8.zip
 raw.githubusercontent.com/well1pyio/*
 raw.githubusercontent.com/welrshaa/FiveM-Mod-Menu/HEAD/Loader.exe
-raw.githubusercontent.com/wenextcoder/Alpha-Dragon-Pos/refs/heads/main/service
+raw.githubusercontent.com/wenextcoder/*
 raw.githubusercontent.com/wenllishX/DMA-Spoofer/HEAD/DMA_Spoofer.exe
 raw.githubusercontent.com/wennerl77/codesnap/main/js/Software_1.1.zip
 raw.githubusercontent.com/wenzi1511/visual-learning/refs/heads/main/node_modules/foreground-child/dist/esm/visual_learning_v3.9.zip
@@ -88194,6 +88552,7 @@ wearsilent.com/
 wearsilent.com/abe.exe
 wearsilent.com/r.bat
 wearsilent.com/wearsilent.jar
+web.archive.org/web/20240808120223if_/http://154.216.19.139/bins/mirai.bin
 web.archive.org/web/20240808120223if_/http:/154.216.19.139/bins/mirai.bin
 web.archive.org/web/20240808120646if_/http://154.216.19.139/bins/mirai.armv4l
 web.archive.org/web/20240808120646if_/http:/154.216.19.139/bins/mirai.armv4l
@@ -88281,9 +88640,7 @@ www.dropbox.com/s/dl/dqrsgzlf8jeefw0/Firefox_67.3.45.js
 www.dropbox.com/s/dl/g4is5u674v6l2yy/Firefox_67.3.16.js
 www.dropbox.com/s/dl/gxfqfem5m813nva/Firefox_67.3.39.js
 www.dropbox.com/s/dl/wpoxoxqe2in4fju/Doc7november00065.js
-www.dropbox.com/scl/fi/27thuy5eve1jjwogmjtwo/Uno-Setup.exe?rlkey=wvxs1ng1uyotyldkrg5hj4tvw&st=n8vvtcy6&dl=1
-www.dropbox.com/scl/fi/e568etnxiaw137zums1kb/uno-setup.exe?rlkey=2bysvu4w3wdposmwwjyzq3hw6&st=svihdl16&dl=1
-www.dropbox.com/scl/fi/puy2ume65hck9rpe59ogn/ElriaGameSetup.zip?rlkey=s8o899zdarxrmbxet8xto5sm9&st=wufbl2xw&dl=1
+www.dropbox.com/scl/fi/vr3tszmsfxv59brsd0zz4/QuietEcho.exe?rlkey=qx9gv7z02triue66ofg9iyu0l&st=ynfufuv2&dl=1
 www.duelvalenza.it/wnnSAFMWPwDXGy95.bin
 www.first-security-verden.de/
 www.hcsnet.com.br/Linux_amd64
